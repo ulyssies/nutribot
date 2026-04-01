@@ -1,0 +1,35 @@
+# Environment — real secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and OS noise
+*.log
+.DS_Store
+
+# Local SQLite (Supabase is production; keep DB files out of git)
+*.db
+
+# Editors (optional — remove if you want shared IDE config)
+.idea/
+.vscode/
